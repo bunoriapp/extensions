@@ -8,4 +8,3 @@ crate-type = ["cdylib", "rlib"]
 
 [dependencies]
 bunori-sdk.workspace = true
-madara-template = { path = "../../templates/madara" }

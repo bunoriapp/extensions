@@ -144,27 +144,53 @@ impl Source for NovelBinsSource {
                 hdrs.insert("Content-Type".to_string(), "application/x-www-form-urlencoded; charset=UTF-8".to_string());
 
                 let t_tab0 = host::time_ms();
-                if let Ok(resp) = host::post(&ajax_url, &body, Some(hdrs)) {
-                    let fetch_ms = host::time_ms() - t_tab0;
-                    let t_j0 = host::time_ms();
-                    if let Ok(json_arr) = serde_json::from_str::<Vec<serde_json::Value>>(&resp) {
-                        let parse_ms = host::time_ms() - t_j0;
-                        log_info!("[{}] Tab [{}] (id={}): fetched in {}ms, parsed {} chapters in {}ms",
-                            meta.id, tab_i + 1, tab_index, fetch_ms, json_arr.len(), parse_ms);
+                match host::post(&ajax_url, &body, Some(hdrs)) {
+                    Ok(resp) => {
+                        let fetch_ms = host::time_ms() - t_tab0;
+                        let t_j0 = host::time_ms();
+                        match serde_json::from_str::<Vec<serde_json::Value>>(&resp) {
+                            Ok(json_arr) => {
+                                let parse_ms = host::time_ms() - t_j0;
+                                log_info!("[{}] Tab [{}] (id={}): fetched in {}ms, parsed {} chapters in {}ms",
+                                    meta.id, tab_i + 1, tab_index, fetch_ms, json_arr.len(), parse_ms);
 
-                        for item in json_arr {
-                            let chap_num = item.get("chapter").and_then(|v| v.as_str()).unwrap_or("");
-                            let title = item.get("title").and_then(|v| v.as_str()).unwrap_or("").to_string();
-                            let num = chap_num.parse::<i32>().unwrap_or((chapters.len() + 1) as i32);
-                            let ch_url = format!("{}/novel/{}/chapter/{}/", meta.base_url, permalink, chap_num);
-                            chapters.push(ChapterDto {
-                                url: ch_url,
-                                title,
-                                index: num,
-                                release_date: None,
-                                scanlation: None,
-                            });
+                                for item in json_arr {
+                                    let chap_num = item.get("chapter").and_then(|v| {
+                                        v.as_str()
+                                            .map(|s| s.trim().to_string())
+                                            .or_else(|| v.as_i64().map(|n| n.to_string()))
+                                            .or_else(|| v.as_u64().map(|n| n.to_string()))
+                                    }).unwrap_or_default();
+
+                                    if chap_num.is_empty() {
+                                        log_warn!("[{}] Tab [{}]: skipping chapter entry missing 'chapter' field: {}", meta.id, tab_index, item);
+                                        continue;
+                                    }
+
+                                    let raw_title = item.get("title").and_then(|v| v.as_str()).unwrap_or("").trim();
+                                    let num = chap_num.parse::<i32>().unwrap_or((chapters.len() + 1) as i32);
+                                    let title = if raw_title.is_empty() {
+                                        format!("Chapter {}", chap_num)
+                                    } else {
+                                        raw_title.to_string()
+                                    };
+                                    let ch_url = format!("{}/novel/{}/chapter/{}/", meta.base_url.trim_end_matches('/'), permalink, chap_num);
+                                    chapters.push(ChapterDto {
+                                        url: ch_url,
+                                        title,
+                                        index: num,
+                                        release_date: None,
+                                        scanlation: None,
+                                    });
+                                }
+                            }
+                            Err(e) => {
+                                log_error!("[{}] Tab [{}] (id={}): failed to parse chapter JSON: {}", meta.id, tab_i + 1, tab_index, e);
+                            }
                         }
+                    }
+                    Err(e) => {
+                        log_error!("[{}] Tab [{}] (id={}): failed to fetch chapters: {}", meta.id, tab_i + 1, tab_index, e);
                     }
                 }
             }

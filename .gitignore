@@ -7,3 +7,6 @@ __pycache__/
 wamr/
 *.aot
 *.tar.gz
+wamrc*
+.python-version
+pyproject.toml

@@ -796,7 +796,6 @@ name = "wuxiaworldsite"
 version = "0.1.0"
 dependencies = [
  "bunori-sdk",
- "madara-template",
 ]
 
 [[package]]
