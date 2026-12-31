@@ -1,0 +1,372 @@
+{
+  "repoName": "extensions",
+  "version": 1,
+  "extensions": [
+    {
+      "id": "asianovel",
+      "name": "AsiaNovel",
+      "version": "1.0.4",
+      "apiVersion": 1,
+      "lang": "en",
+      "baseUrl": "https://www.asianovel.net",
+      "authors": [
+        "Binit06"
+      ],
+      "isDeprecated": false,
+      "latestChangelog": "- Updated card parsing for Fictioneer v3 layout (`article.fcv3-card`) with legacy fallback\n- Added search pagination, genres, status, and real DOM chapter titles (with `ld+json` fallback)\n- Fixed typo in default User-Agent (`Safari/04.1` -> `Safari/604.1`)\n- Set `webviewNeeded` to `true` due to Cloudflare challenge",
+      "iconPath": "assets/icon.webp",
+      "iconUrl": "https://bunoriapp.github.io/extensions/icons/asianovel.webp",
+      "bextUrl": "https://github.com/bunoriapp/extensions/releases/download/v-93362ee/asianovel.bext",
+      "size": 1338083,
+      "sha256": "aa0a81b971713c041ebd9f13a74eefe8be10246c423c9f4a9e4f83af38f497bd",
+      "artifacts": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "webviewNeeded": true,
+      "runnerConcurrency": 3,
+      "runnerCooldown": 1000,
+      "maxAttempts": 3
+    },
+    {
+      "id": "daotekno",
+      "name": "DaoTekno",
+      "version": "1.0.2",
+      "apiVersion": 1,
+      "lang": "en",
+      "baseUrl": "https://daotekno.com",
+      "authors": [
+        "Binit06"
+      ],
+      "isDeprecated": false,
+      "latestChangelog": "- Reduced runner concurrency since website has high block cases",
+      "iconPath": "assets/icon.webp",
+      "iconUrl": "https://bunoriapp.github.io/extensions/icons/daotekno.webp",
+      "bextUrl": "https://github.com/bunoriapp/extensions/releases/download/v-93362ee/daotekno.bext",
+      "size": 1332368,
+      "sha256": "76451e6dd6af8577e3a0e1d22e2b45555fd601a1b6c9089ec9608cf9c08990b0",
+      "artifacts": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "webviewNeeded": true,
+      "runnerConcurrency": 1,
+      "runnerCooldown": 1000,
+      "maxAttempts": 3
+    },
+    {
+      "id": "lunarletters",
+      "name": "LunarLetters",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "lang": "en",
+      "baseUrl": "https://lunarletters.com",
+      "authors": [
+        "Binit06"
+      ],
+      "isDeprecated": true,
+      "deprecationReason": "Website Shut Down",
+      "latestChangelog": "- **DEPRECATED** : The website has been permanently closed.",
+      "iconPath": "assets/icon.webp",
+      "iconUrl": "https://bunoriapp.github.io/extensions/icons/lunarletters.webp",
+      "bextUrl": "https://github.com/bunoriapp/extensions/releases/download/v-8060d73/lunarletters.bext",
+      "size": 1337945,
+      "sha256": "12427e2491a84813c4dbee9b5620df958894020282ad7c1a0f66738f3b78baef",
+      "artifacts": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "webviewNeeded": false,
+      "runnerConcurrency": 3,
+      "runnerCooldown": 1000,
+      "maxAttempts": 3
+    },
+    {
+      "id": "novgo",
+      "name": "Nov Go",
+      "version": "1.0.2",
+      "apiVersion": 1,
+      "lang": "en",
+      "baseUrl": "https://novgo.net",
+      "authors": [
+        "Binit06"
+      ],
+      "isDeprecated": false,
+      "latestChangelog": "- Initial release.",
+      "iconPath": "assets/icon.webp",
+      "iconUrl": "https://bunoriapp.github.io/extensions/icons/novgo.webp",
+      "bextUrl": "https://github.com/bunoriapp/extensions/releases/download/v-8060d73/novgo.bext",
+      "size": 1301145,
+      "sha256": "a8c46b74ccb64ee03a302b580406306e80426b267fac5bf26e513535c0586d29",
+      "artifacts": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "webviewNeeded": true,
+      "runnerConcurrency": 2,
+      "runnerCooldown": 1000,
+      "maxAttempts": 3
+    },
+    {
+      "id": "novelarchive",
+      "name": "Novel Archive",
+      "version": "1.0.4",
+      "apiVersion": 1,
+      "lang": "en",
+      "baseUrl": "https://novelarchive.cc",
+      "authors": [
+        "Binit06"
+      ],
+      "isDeprecated": false,
+      "latestChangelog": "- Added novel listing\n- Added genre listing",
+      "iconPath": "assets/icon.webp",
+      "iconUrl": "https://bunoriapp.github.io/extensions/icons/novelarchive.webp",
+      "bextUrl": "https://github.com/bunoriapp/extensions/releases/download/v-8060d73/novelarchive.bext",
+      "size": 475477,
+      "sha256": "be380e0ebc986a438f10b2228d8bc2d1d522d08ed464396a5f8841e66cc5a5f0",
+      "artifacts": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "webviewNeeded": false,
+      "runnerConcurrency": 3,
+      "runnerCooldown": 1000,
+      "maxAttempts": 3
+    },
+    {
+      "id": "novelbins",
+      "name": "Novel Bins",
+      "version": "1.0.4",
+      "apiVersion": 1,
+      "lang": "en",
+      "baseUrl": "https://novelbins.com",
+      "authors": [
+        "Binit06"
+      ],
+      "isDeprecated": false,
+      "latestChangelog": "- Fixed paginated chapter fetching when AJAX returns `chapter` as a JSON integer instead of a string\n- Added error logging for failed chapter tab requests and JSON parse errors",
+      "iconPath": "assets/icon.webp",
+      "iconUrl": "https://bunoriapp.github.io/extensions/icons/novelbins.webp",
+      "bextUrl": "https://github.com/bunoriapp/extensions/releases/download/v-93362ee/novelbins.bext",
+      "size": 1384739,
+      "sha256": "53f01c255e10ee662967a4f3e7f85424422de8d3d2dad7ab1303fb3a706fae1a",
+      "artifacts": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "webviewNeeded": false,
+      "runnerConcurrency": 5,
+      "runnerCooldown": 1000,
+      "maxAttempts": 3
+    },
+    {
+      "id": "novelfire",
+      "name": "Novel Fire",
+      "version": "1.0.5",
+      "apiVersion": 1,
+      "lang": "en",
+      "baseUrl": "https://novelfire.net",
+      "authors": [
+        "Binit06"
+      ],
+      "isDeprecated": true,
+      "deprecationReason": "Website Shut Down",
+      "latestChangelog": "- Deprecated extension (website shut down)",
+      "iconPath": "assets/icon.webp",
+      "iconUrl": "https://bunoriapp.github.io/extensions/icons/novelfire.webp",
+      "bextUrl": "https://github.com/bunoriapp/extensions/releases/download/v-93362ee/novelfire.bext",
+      "size": 1347376,
+      "sha256": "6f7429b8d2370721d8e348c64bf95a332939135c2c8f787a204eacfe02a106b3",
+      "artifacts": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "webviewNeeded": false,
+      "runnerConcurrency": 4,
+      "runnerCooldown": 1000,
+      "maxAttempts": 3
+    },
+    {
+      "id": "novelfull",
+      "name": "Novel Full",
+      "version": "1.0.3",
+      "apiVersion": 1,
+      "lang": "en",
+      "baseUrl": "https://novelfull.com",
+      "authors": [
+        "Binit06"
+      ],
+      "isDeprecated": false,
+      "latestChangelog": "- Updated to latest template",
+      "iconPath": "assets/icon.webp",
+      "iconUrl": "https://bunoriapp.github.io/extensions/icons/novelfull.webp",
+      "bextUrl": "https://github.com/bunoriapp/extensions/releases/download/v-8060d73/novelfull.bext",
+      "size": 1304720,
+      "sha256": "14cadeaefa6c2083bee6181346c1cb5665294918d22c2518b023dc3f4f93b0fc",
+      "artifacts": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "webviewNeeded": false,
+      "runnerConcurrency": 3,
+      "runnerCooldown": 1000,
+      "maxAttempts": 3
+    },
+    {
+      "id": "novelphoenix",
+      "name": "Novel Phoenix",
+      "version": "1.0.3",
+      "apiVersion": 1,
+      "lang": "en",
+      "baseUrl": "https://novelphoenix.com",
+      "authors": [
+        "Binit06"
+      ],
+      "isDeprecated": false,
+      "latestChangelog": "- Updated to match novelfire template",
+      "iconPath": "assets/icon.webp",
+      "iconUrl": "https://bunoriapp.github.io/extensions/icons/novelphoenix.webp",
+      "bextUrl": "https://github.com/bunoriapp/extensions/releases/download/v-8060d73/novelphoenix.bext",
+      "size": 1353629,
+      "sha256": "c4bb58d77251dcacdc799157be74eaf0d9227561eeada4ff39c1edaba654270a",
+      "artifacts": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "webviewNeeded": false,
+      "runnerConcurrency": 3,
+      "runnerCooldown": 1000,
+      "maxAttempts": 3
+    },
+    {
+      "id": "novelupdates",
+      "name": "Novel Updates",
+      "version": "1.0.11",
+      "apiVersion": 1,
+      "lang": "en",
+      "baseUrl": "https://www.novelupdates.com",
+      "authors": [
+        "Binit06"
+      ],
+      "isDeprecated": false,
+      "latestChangelog": "- Initial release.",
+      "iconPath": "assets/icon.webp",
+      "iconUrl": "https://bunoriapp.github.io/extensions/icons/novelupdates.webp",
+      "bextUrl": "https://github.com/bunoriapp/extensions/releases/download/v-8060d73/novelupdates.bext",
+      "size": 1350284,
+      "sha256": "92057df556eddf1f5200b238da56e8f47fee43e55f51be7be2caeb8236c24051",
+      "artifacts": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "webviewNeeded": true,
+      "runnerConcurrency": 1,
+      "runnerCooldown": 9000,
+      "maxAttempts": 3
+    },
+    {
+      "id": "novelbuddy",
+      "name": "NovelBuddy",
+      "version": "1.0.1",
+      "apiVersion": 1,
+      "lang": "en",
+      "baseUrl": "https://novelbuddy.me",
+      "authors": [
+        "Binit06"
+      ],
+      "isDeprecated": false,
+      "latestChangelog": "- Initial release.",
+      "iconPath": "assets/icon.webp",
+      "iconUrl": "https://bunoriapp.github.io/extensions/icons/novelbuddy.webp",
+      "bextUrl": "https://github.com/bunoriapp/extensions/releases/download/v-8060d73/novelbuddy.bext",
+      "size": 2944771,
+      "sha256": "bf72ddd05b803853f7b2795ad6e0cbe4644712d4cec39f0e15cda7a2ef6e97e2",
+      "artifacts": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "webviewNeeded": false,
+      "runnerConcurrency": 3,
+      "runnerCooldown": 1000,
+      "maxAttempts": 3
+    },
+    {
+      "id": "readnovelfull",
+      "name": "Read Novel Full",
+      "version": "1.0.1",
+      "apiVersion": 1,
+      "lang": "en",
+      "baseUrl": "https://readnovelfull.com",
+      "authors": [
+        "Binit06"
+      ],
+      "isDeprecated": false,
+      "latestChangelog": "- Update to latest template",
+      "iconPath": "assets/icon.webp",
+      "iconUrl": "https://bunoriapp.github.io/extensions/icons/readnovelfull.webp",
+      "bextUrl": "https://github.com/bunoriapp/extensions/releases/download/v-8060d73/readnovelfull.bext",
+      "size": 1305572,
+      "sha256": "c362da97caf101236f57639c4a0a910ea2a77367a08ab8a5b74f351f95f5f936",
+      "artifacts": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "webviewNeeded": false,
+      "runnerConcurrency": 3,
+      "runnerCooldown": 1000,
+      "maxAttempts": 3
+    },
+    {
+      "id": "royalroad",
+      "name": "Royal Road",
+      "version": "1.0.1",
+      "apiVersion": 1,
+      "lang": "en",
+      "baseUrl": "https://www.royalroad.com",
+      "authors": [
+        "Binit06"
+      ],
+      "isDeprecated": false,
+      "latestChangelog": "- Initial release.",
+      "iconPath": "assets/icon.webp",
+      "iconUrl": "https://bunoriapp.github.io/extensions/icons/royalroad.webp",
+      "bextUrl": "https://github.com/bunoriapp/extensions/releases/download/v-8060d73/royalroad.bext",
+      "size": 1332156,
+      "sha256": "afeb5576508c3742f548473ac6a62b7cd3510750e8916f9a798ebc28ee65fee4",
+      "artifacts": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "webviewNeeded": false,
+      "runnerConcurrency": 3,
+      "runnerCooldown": 1000,
+      "maxAttempts": 3
+    },
+    {
+      "id": "wuxiaworldsite",
+      "name": "WuxiaWorld.Site",
+      "version": "1.0.1",
+      "apiVersion": 1,
+      "lang": "en",
+      "baseUrl": "https://wuxiaworld.site",
+      "authors": [
+        "Binit06"
+      ],
+      "isDeprecated": false,
+      "latestChangelog": "- Rewrote source scraper for the new Next.js site architecture (replacing Madara template)\n- Added paginated chapter list extraction via `/novel/{slug}/chapters?page=N`, search via `/novels-list?search=`, and listings (`latest`, `popular`, `new`, `most-chapters`, `completed`)\n- Decoded `/_next/image` proxy URLs to direct CDN image URLs",
+      "iconPath": "assets/icon.webp",
+      "iconUrl": "https://bunoriapp.github.io/extensions/icons/wuxiaworldsite.webp",
+      "bextUrl": "https://github.com/bunoriapp/extensions/releases/download/v-93362ee/wuxiaworldsite.bext",
+      "size": 1344805,
+      "sha256": "502211f85eea2321e2182a0607bf76d63b0f6033affdfd5acfae36fddf370b68",
+      "artifacts": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "webviewNeeded": false,
+      "runnerConcurrency": 3,
+      "runnerCooldown": 1000,
+      "maxAttempts": 3
+    }
+  ]
+}

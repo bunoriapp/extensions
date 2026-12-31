@@ -1,0 +1,16 @@
+repo/index.json
+repo/index.min.json
+repo/icons/novelbuddy.webp
+repo/icons/royalroad.webp
+repo/icons/novelphoenix.webp
+repo/icons/novelupdates.webp
+repo/icons/novelfire.webp
+repo/icons/novelbins.webp
+repo/icons/daotekno.webp
+repo/icons/wuxiaworldsite.webp
+repo/icons/novelarchive.webp
+repo/icons/lunarletters.webp
+repo/icons/novgo.webp
+repo/icons/asianovel.webp
+repo/icons/readnovelfull.webp
+repo/icons/novelfull.webp
